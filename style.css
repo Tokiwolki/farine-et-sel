@@ -1,0 +1,132 @@
+/* ===== Base de la page ===== */
+body {
+    margin: 0;                      /* enlève les marges du navigateur */
+    font-family: "Inter", sans-serif;
+    background: #fbf6ee;            /* fond crème */
+    color: #2b2118;                 /* texte marron foncé */
+}
+
+/* ===== Header (ton code + déco) ===== */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    background: white;
+    border-bottom: 3px solid #c8832e;   /* ligne orange en dessous */
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.titre_et_recherche {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+h1 {
+    margin: 0;
+    font-size: 1.6rem;
+    color: #a8681b;
+}
+
+/* ===== Barre de recherche ===== */
+search label {
+    display: none;                  /* cache "Rechercher" seulement dans la barre de recherche */
+}
+
+input {
+    padding: 8px 14px;
+    border: 2px solid #ddd;
+    border-radius: 20px;            /* bords arrondis */
+    font-size: 1rem;
+}
+
+input:focus {
+    outline: none;
+    border-color: #c8832e;          /* devient orange quand on clique dedans */
+}
+
+button {
+    padding: 8px 16px;
+    border: none;
+    border-radius: 20px;
+    background: #c8832e;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #a8681b;            /* plus foncé quand la souris passe dessus */
+}
+
+/* ===== Menu de navigation ===== */
+.tcs > nav {
+    display: flex;
+    gap: 10px;                      /* espace entre les liens */
+}
+
+nav a {
+    padding: 8px 16px;
+    border-radius: 20px;
+    background: #f3e6d0;
+    color: #2b2118;
+    text-decoration: none;          /* enlève le soulignement */
+    font-weight: 600;
+}
+
+nav a:hover {
+    background: #c8832e;
+    color: white;
+}
+
+/* ===== Contenu principal ===== */
+main {
+    max-width: 1000px;
+    margin: 40px auto;              /* centre le contenu */
+    padding: 0 20px;
+    font-size: 1.15rem;
+    line-height: 1.6;
+}
+
+/* ===== Image (ton code + déco) ===== */
+.farine {
+    display: flex;
+    justify-content: end;
+}
+
+.farine img {
+    border-radius: 16px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+}
+
+/* ===== Footer ===== */
+footer {
+    padding: 20px;
+    text-align: center;
+    background: #2b2118;
+    color: white;
+}
+/* ===== Page Support ===== */
+.support {
+    max-width: 500px;               /* limite la largeur du formulaire */
+}
+
+.support label {
+    display: block;                 /* un label par ligne */
+    margin-top: 15px;
+}
+
+.support input,
+.support select,
+.support textarea {
+    width: 100%;                    /* champs sur toute la largeur */
+    box-sizing: border-box;
+    padding: 8px;
+    margin-top: 5px;
+}
+
+.support button {
+    margin-top: 20px;
+}
+    

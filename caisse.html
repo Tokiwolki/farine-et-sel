@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Farine & Sel – Caisse</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <div class="titre_et_recherche">
+            <h1>Farine & Sel – Centre-ville</h1>
+            <search>
+                <form action="#" method="get">
+                    <label for="champ-recherche">Rechercher</label>
+                    <input
+                    type="search"
+                    id="champ-recherche"
+                    name="q"
+                    placeholder="Mot-clé..."
+                    required
+                    >
+                    <button type="submit">Rechercher</button>
+                </form>
+            </search>
+        </div>
+        <div class="tcs">
+            <nav>
+                <a href="index.html">Tableau de bord</a>
+                <a href="caisse.html">Caisse</a>
+                <a href="support.html">Support</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <h2>Caisse</h2>
+        <p>Choisis les quantités, le total se calcule tout seul.</p>
+
+        <table>
+            <tr>
+                <th>Produit</th>
+                <th>Prix au kg</th>
+                <th>Quantité (kg)</th>
+            </tr>
+            <tr>
+                <td>Farine</td>
+                <td>2 €</td>
+                <td><input type="number" class="quantite" data-prix="2" value="0" min="0"></td>
+            </tr>
+            <tr>
+                <td>Sel</td>
+                <td>1 €</td>
+                <td><input type="number" class="quantite" data-prix="1" value="0" min="0"></td>
+            </tr>
+        </table>
+
+        <p class="total">Total : <span id="total">0</span> €</p>
+        <button type="button" onclick="calculer()">Calculer le total</button>
+    </main>
+
+    <footer>
+        <p>Tikéo – Maquette réalisée par Terry Grunenwald</p>
+    </footer>
+
+    <script>
+        function calculer() {
+            let total = 0;                                          // on part de 0
+            let champs = document.querySelectorAll(".quantite");    // on récupère les cases de quantité
+
+            for (let i = 0; i < champs.length; i++) {
+                let prix = champs[i].dataset.prix;                  // le prix du produit
+                let quantite = champs[i].value;                     // la quantité tapée
+                total = total + prix * quantite;                    // on ajoute au total
+            }
+
+            document.getElementById("total").textContent = total;   // on affiche le total
+        }
+    </script>
+</body>
+
+</html>

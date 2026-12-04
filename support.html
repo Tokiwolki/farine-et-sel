@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Farine & Sel – Support</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <div class="titre_et_recherche">
+            <h1>Farine & Sel – Centre-ville</h1>
+            <search>
+                <form action="#" method="get">
+                    <label for="champ-recherche">Rechercher</label>
+                    <input
+                    type="search"
+                    id="champ-recherche"
+                    name="q"
+                    placeholder="Mot-clé..."
+                    required
+                    >
+                    <button type="submit">Rechercher</button>
+                </form>
+            </search>
+        </div>
+        <div class="tcs">
+            <nav>
+                <a href="index.html">Tableau de bord</a>
+                <a href="caisse.html">Caisse</a>
+                <a href="support.html">Support</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <h2>Support</h2>
+        <p>Un souci avec la caisse ou le tableau de bord ? Remplis le formulaire et on te répond vite.</p>
+
+        <div class="support">
+
+            <!-- Formulaire de contact -->
+            <section class="carte">
+                <h3>Envoyer une demande</h3>
+                <form action="#" method="post">
+
+                    <label for="nom">Nom</label>
+                    <input type="text" id="nom" name="nom" placeholder="Ton nom" required>
+
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" placeholder="exemple@mail.fr" required>
+
+                    <label for="sujet">Sujet</label>
+                    <select id="sujet" name="sujet">
+                        <option value="caisse">Problème de caisse</option>
+                        <option value="tableau">Problème de tableau de bord</option>
+                        <option value="autre">Autre</option>
+                    </select>
+
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="5" placeholder="Explique ton problème..." required></textarea>
+
+                    <button type="submit">Envoyer</button>
+                </form>
+            </section>
+
+            <!-- Questions fréquentes -->
+            <section class="carte">
+                <h3>Questions fréquentes</h3>
+
+                <details>
+                    <summary>La caisse ne s'ouvre pas, que faire ?</summary>
+                    <p>Recharge la page, puis vérifie ta connexion internet. Si ça ne marche toujours pas, envoie-nous une demande.</p>
+                </details>
+
+                <details>
+                    <summary>Comment modifier un prix ?</summary>
+                    <p>Va dans la page Caisse, clique sur le produit puis change son prix.</p>
+                </details>
+
+                <details>
+                    <summary>Combien de temps pour avoir une réponse ?</summary>
+                    <p>On répond en général sous 24 heures.</p>
+                </details>
+            </section>
+
+        </div>
+    </main>
+
+    <footer>
+        <p>Tikéo – Maquette réalisée par Terry Grunenwald</p>
+    </footer>
+</body>
+
+</html>
